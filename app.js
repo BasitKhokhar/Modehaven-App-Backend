@@ -16,6 +16,7 @@ const paymentRoutes = require('./routes/paymentRoutes');
 const contentRoutes = require('./routes/contentRoutes');
 const notificationsRoutes = require('./routes/NotificationsRoutes');
 const splashScreensRoutes = require('./routes/splashScreensRoutes');
+const wishlistRoutes = require('./routes/wishlistRoutes');
 
 const app = express();
 app.use(cors());
@@ -31,6 +32,7 @@ app.use('/payments', paymentRoutes);
 app.use('/content', contentRoutes);
 app.use('/notifications', notificationsRoutes);
 app.use('/splashscreens', splashScreensRoutes);
+app.use('/wishlist', wishlistRoutes);
 
 app.get('/', (req, res) => res.send("Basit's Sanitary APp modular backend is live 🚀"));
 app.get("/test-db", async (req, res) => {
